@@ -1,0 +1,4 @@
+cd path/to/bank-app
+git remote add origin https://github.com/manager001/firstmoney-bank.git
+git branch -M main
+git push -u origin main
